@@ -44,6 +44,7 @@
     kitty.enable = true;
     nixcord.enable = true;
     nixvim.enable = true;
+    plasma.enable = true;
     stylix.enable = true;
     vscode.enable = true;
     xdg.enable = true;

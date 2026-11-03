@@ -10,6 +10,7 @@
     spotiflac # Tool to download music from Spotify in FLAC format
     spotify # Proprietary music streaming service client
     pear-desktop # Youtube Music client
+    discord
 
     # Messengers & Clients
     telegram-desktop # Fast and secure desktop client for Telegram messenger
@@ -23,6 +24,7 @@
     artix-games-launcher # Desktop launcher for Artix Entertainment games
     interlude # YAVSRG
     bolt-launcher # Alternative launcher for RuneScape
+    luanti
 
     # Productivity & Notes
     obsidian # Powerful, local-first markdown note-taking app

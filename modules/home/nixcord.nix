@@ -23,7 +23,6 @@ in
           expressionCloner.enable = true;
           readAllNotificationsButton.enable = true;
           newGuildSettings.enable = true;
-          imageZoom.enable = true;
           translate.enable = true;
           musicRichPresence = {
             enable = true;

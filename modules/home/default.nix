@@ -12,6 +12,7 @@
     ./htop.nix
     ./kitty.nix
     ./nixcord.nix
+    ./plasma.nix
     ./stylix.nix
     ./vscode.nix
     ./xdg.nix

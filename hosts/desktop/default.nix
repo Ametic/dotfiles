@@ -42,8 +42,9 @@
     gtk.enable = true;
     htop.enable = true;
     kitty.enable = true;
-    nixcord.enable = true;
+    nixcord.enable = false;
     nixvim.enable = true;
+    plasma.enable = true;
     stylix.enable = true;
     vscode.enable = true;
     xdg.enable = true;
