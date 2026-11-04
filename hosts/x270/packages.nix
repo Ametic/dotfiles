@@ -28,5 +28,10 @@
     # Networking & Security
     proton-vpn # Official GUI client for Proton VPN service
   ];
+
+  core.flatpak.packages = [
+    "com.github.tchx84.Flatseal"
+    "it.mijorus.gearlever"
+  ];
 }
 
