@@ -8,7 +8,11 @@
 
   core = {
     boot.enable = true;
-    desktop.enable = true;
+    desktop = {
+      enable = true;
+      plasma.enable = true;
+      umbriel.enable = false;
+    };
     drivers = {
       enable = true;
       amd.enable = false;

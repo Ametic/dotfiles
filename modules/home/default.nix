@@ -14,6 +14,7 @@
     ./nixcord.nix
     ./plasma.nix
     ./stylix.nix
+    ./umbriel.nix
     ./vscode.nix
     ./xdg.nix
     ./zsh

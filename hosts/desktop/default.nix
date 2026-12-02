@@ -8,7 +8,11 @@
 
   core = {
     boot.enable = true;
-    desktop.enable = true;
+    desktop = {
+      enable = true;
+      plasma.enable = true;
+      umbriel.enable = true;
+    };
     drivers = {
       enable = true;
       amd.enable = true;
@@ -46,6 +50,7 @@
     nixvim.enable = true;
     plasma.enable = true;
     stylix.enable = true;
+    umbriel.enable = true;
     vscode.enable = true;
     xdg.enable = true;
     zsh.enable = true;
