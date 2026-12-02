@@ -34,9 +34,6 @@ in
         "vm.dirty_background_ratio" = 5;
         "vm.dirty_expire_centisecs" = 3000;
         "vm.dirty_writeback_centisecs" = 1500;
-        "net.core.default_qdisc" = "cake";
-        "net.ipv4.tcp_congestion_control" = "bbr";
-        "net.ipv4.tcp_fin_timeout" = 15;
         "fs.inotify.max_user_watches" = 524288;
         "fs.inotify.max_user_instances" = 1024;
       };
