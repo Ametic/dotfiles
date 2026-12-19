@@ -40,11 +40,6 @@ in
       "qtwebengine-5.15.19"
       "electron-39.8.10"
     ];
-    nixpkgs.config.packageOverrides = pkgs: {
-      curl = pkgs.curl.override {
-        http2Support = true;
-      };
-    };
 
     environment.systemPackages = with pkgs; [
       # Multimedia

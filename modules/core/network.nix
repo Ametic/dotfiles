@@ -12,7 +12,6 @@ in
       hostName = lib.mkDefault host;
       networkmanager.enable = true;
       enableIPv6 = true;
-      dhcpcd.wait = "background";
     };
     systemd.services.NetworkManager-wait-online.enable = false;
     environment.systemPackages = with pkgs; [ networkmanagerapplet ];

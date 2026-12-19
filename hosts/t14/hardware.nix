@@ -1,4 +1,4 @@
-# UWAGA: Podmień UUID partycji poniżej na wygenerowane przez `nixos-generate-config` na docelowym ThinkPadzie X270.
+# UWAGA: Podmień UUID partycji poniżej na wygenerowane przez `nixos-generate-config` na docelowym ThinkPadzie T14.
 { config, lib, pkgs, modulesPath, ... }:
 
 {

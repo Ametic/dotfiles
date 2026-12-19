@@ -50,7 +50,7 @@
     {
       nixosConfigurations = {
         desktop = mkHost "desktop";
-        x270 = mkHost "x270";
+        t14 = mkHost "t14";
       };
     };
 }
