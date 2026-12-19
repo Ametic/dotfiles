@@ -50,6 +50,16 @@
     nixvim.enable = true;
     plasma.enable = true;
     stylix.enable = true;
+    umbriel = {
+      enable = true;
+      outputs = { 
+        eDP-1 = {
+          mode = "1920x1080@60.000";
+          position = [ 0 0 ];
+          scale = 1.0;
+        };
+      };
+    };
     vscode.enable = true;
     xdg.enable = true;
     zsh.enable = true;

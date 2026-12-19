@@ -50,7 +50,23 @@
     nixvim.enable = true;
     plasma.enable = true;
     stylix.enable = true;
-    umbriel.enable = true;
+    umbriel = {
+      enable = true;
+      xwaylandPrimaryOutput = "DP-2";
+      workspaceOutputs = [ "DP-2" "HDMI-A-1" ];
+      outputs = {
+        DP-2 = {
+          mode = "1920x1080@180.000";
+          position = [ 0 0 ];
+          scale = 1.0;
+        };
+        HDMI-A-1 = {
+          mode = "1920x1080@72.000";
+          position = [ 1920 0 ];
+          scale = 1.0;
+        };
+      };
+    };
     vscode.enable = true;
     xdg.enable = true;
     zsh.enable = true;
