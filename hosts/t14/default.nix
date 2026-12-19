@@ -47,7 +47,7 @@
     htop.enable = true;
     kitty.enable = true;
     nixcord.enable = false;
-    nixvim.enable = true;
+    nvchad.enable = true;
     plasma.enable = true;
     stylix.enable = true;
     umbriel = {

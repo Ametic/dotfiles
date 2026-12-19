@@ -11,8 +11,8 @@
       url = "github:nix-community/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nixvim = {
-      url = "github:nix-community/nixvim";
+    nix4nvchad = {
+      url = "github:nix-community/nix4nvchad";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     umbriel = {
@@ -30,7 +30,7 @@
     };
   };
 
-  outputs = { self, nixpkgs, home-manager, nix-flatpak, nixvim, stylix, ... }@inputs:
+  outputs = { self, nixpkgs, home-manager, nix-flatpak, stylix, ... }@inputs:
     let
       system = "x86_64-linux";
       username = "jakub";

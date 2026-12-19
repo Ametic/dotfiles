@@ -8,7 +8,7 @@
     ./fastfetch
     ./git.nix
     ./gtk.nix
-    ./nixvim.nix
+    ./nvchad.nix
     ./htop.nix
     ./kitty.nix
     ./nixcord.nix
