@@ -33,6 +33,10 @@ in
       };
       nix-ld.enable = true;
       npm.enable = true;
+      localsend = {
+        enable = true;
+        openFirewall = true;
+      };
     };
 
     nixpkgs.config.allowUnfree = true;

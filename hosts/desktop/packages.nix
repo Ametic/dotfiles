@@ -38,7 +38,6 @@
     droidcam # Tool to use your Android phone as a wireless webcam
     bazaar # Distributed version control system (bzr)
     hugo # Static site generator
-    localsend
 
     # Launchers
     stremio-linux-shell # Media streaming application framework for movies and TV series

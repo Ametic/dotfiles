@@ -10,8 +10,8 @@ let
         ws = toString idx;
       in
       [
-        { name = "Mod+${key}"; value = "workspace-switch ${ws}${suffix}"; }
-        { name = "Mod+Shift+${key}"; value = "window-move-to-workspace ${ws}${suffix}"; }
+        { name = "Mod+${key}"; value = "workspace-switch --index ${ws}${suffix}"; }
+        { name = "Mod+Shift+${key}"; value = "window-move-to-workspace --index ${ws}${suffix}"; }
       ]
     ) keys));
 
@@ -51,6 +51,12 @@ in
       type = lib.types.attrsOf lib.types.anything;
       default = { };
       description = "Dodatkowe lub nadpisujące skróty klawiszowe ([keybinds]).";
+    };
+
+    inputDevices = lib.mkOption {
+      type = lib.types.listOf (lib.types.attrsOf lib.types.anything);
+      default = [ ];
+      description = "Konfiguracja konkretnych urządzeń wejściowych ([[input.device]]).";
     };
   };
 
@@ -100,6 +106,8 @@ in
             follows_mouse = "sloppy";
             hover_raises = false;
           };
+        } // lib.optionalAttrs (cfg.inputDevices != [ ]) {
+          device = cfg.inputDevices;
         };
 
         keybinds = {

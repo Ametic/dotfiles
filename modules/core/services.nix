@@ -16,6 +16,7 @@ in
         mountOnMedia = true;
       };
       gvfs.enable = true;
+      upower.enable = true; 
       openssh = {
         enable = true;
         settings = {

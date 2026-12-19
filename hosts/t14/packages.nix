@@ -10,6 +10,7 @@
     telegram-desktop # Fast and secure desktop client for Telegram messenger
     element-desktop # Feature-rich client for the Matrix communication protocol
     filezilla # Graphical FTP, FTPS and SFTP client
+    discord
 
     # Productivity & Notes
     obsidian # Powerful, local-first markdown note-taking app
@@ -20,7 +21,6 @@
     powertop # Analyze power consumption on Intel-based laptops
     nodejs # JavaScript runtime built on Chrome's V8 engine
     ntfs3g # Third-party NTFS read and write driver for Linux
-    localsend
 
     # Networking & Security
     proton-vpn # Official GUI client for Proton VPN service

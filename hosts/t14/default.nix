@@ -46,7 +46,7 @@
     gtk.enable = true;
     htop.enable = true;
     kitty.enable = true;
-    nixcord.enable = true;
+    nixcord.enable = false;
     nixvim.enable = true;
     plasma.enable = true;
     stylix.enable = true;
@@ -59,6 +59,13 @@
           scale = 1.0;
         };
       };
+      inputDevices = [
+        {
+          name = "TPPS/2 Elan TrackPoint";
+          accel_profile = "flat";
+          sensitivity = 0.0;
+        }
+      ];
     };
     vscode.enable = true;
     xdg.enable = true;
