@@ -10,20 +10,20 @@
     boot.enable = true;
     desktop = {
       enable = true;
-      plasma.enable = true;
-      umbriel.enable = false;
+      plasma.enable = false;
+      umbriel.enable = true;
     };
     drivers = {
       enable = true;
-      amd.enable = false;
-      intel.enable = true;
+      amd.enable = true;
+      intel.enable = false;
       qmk.enable = false;
       xone.enable = false;
       docker.enable = false;
     };
     flatpak.enable = false;
     fonts.enable = true;
-    gaming.enable = false;
+    gaming.enable = true;
     network.enable = true;
     packages.enable = true;
     security.enable = true;
