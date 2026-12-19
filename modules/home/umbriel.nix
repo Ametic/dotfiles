@@ -17,7 +17,6 @@ in
         shell.font = "JetBrainsMono Nerd Font";
         theme = {
           mode = "dark";
-          source = "builtin";
           builtin = "Catppuccin";
         };
       };
