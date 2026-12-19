@@ -11,7 +11,7 @@
     desktop = {
       enable = true;
       plasma.enable = true;
-      umbriel.enable = true;
+      umbriel.enable = false;
     };
     drivers = {
       enable = true;
