@@ -76,7 +76,6 @@ in
       # Utilities
       libnotify                   # Library for sending desktop notifications
       uwsm                        # Universal Wayland Session Manager
-      floorp-bin
 
       # Tools
       bun                         # Fast all-in-one JavaScript runtime, bundler, test runner, and package manager
