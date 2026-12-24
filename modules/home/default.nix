@@ -7,6 +7,7 @@
     ./cava.nix
     ./fastfetch
     ./git.nix
+    ./gnome.nix
     ./gtk.nix
     ./nvchad.nix
     ./htop.nix

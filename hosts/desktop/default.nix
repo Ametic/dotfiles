@@ -11,6 +11,7 @@
     desktop = {
       enable = true;
       plasma.enable = true;
+      gnome.enable = false;
       umbriel.enable = false;
     };
     drivers = {
@@ -43,6 +44,7 @@
     cava.enable = true;
     fastfetch.enable = true;
     git.enable = true;
+    gnome.enable = false;
     gtk.enable = true;
     htop.enable = true;
     kitty.enable = true;

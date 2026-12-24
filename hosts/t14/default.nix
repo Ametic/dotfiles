@@ -11,7 +11,8 @@
     desktop = {
       enable = true;
       plasma.enable = false;
-      umbriel.enable = true;
+      gnome.enable = true;
+      umbriel.enable = false;
     };
     drivers = {
       enable = true;
@@ -43,6 +44,7 @@
     cava.enable = true;
     fastfetch.enable = true;
     git.enable = true;
+    gnome.enable = true;
     gtk.enable = true;
     htop.enable = true;
     kitty.enable = true;
@@ -51,7 +53,7 @@
     plasma.enable = true;
     stylix.enable = true;
     umbriel = {
-      enable = true;
+      enable = false;
       outputs = { 
         eDP-1 = {
           mode = "1920x1080@60.000";
